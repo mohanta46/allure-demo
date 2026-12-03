@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4333","Screenshot and text attachments","chromium","2026-12-03","passed","2026-12-03","Attachments Suite","allure-demo.spec.js","",""
+"","4338","Test crashes with an error","chromium","2026-12-03","failed","2026-12-03","Home Page Suite","allure-demo.spec.js","",""
+"","0","Feature not ready yet","chromium","2026-12-03","skipped","2026-12-03","Home Page Suite","allure-demo.spec.js","",""
+"","5272","Test times out","chromium","2026-12-03","broken","2026-12-03","Home Page Suite","allure-demo.spec.js","",""
+"","4305","Title is correct","chromium","2026-12-03","passed","2026-12-03","Home Page Suite","allure-demo.spec.js","",""
+"","7497","Title check fails","chromium","2026-12-03","failed","2026-12-03","Home Page Suite","allure-demo.spec.js","",""
